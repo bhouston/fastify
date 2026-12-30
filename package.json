@@ -6,6 +6,8 @@
   "type": "commonjs",
   "types": "fastify.d.ts",
   "scripts": {
+    "vsc": "vsc",
+    "verify": "vsc",
     "bench": "branchcmp -r 2 -g -s \"npm run benchmark\"",
     "benchmark": "concurrently -k -s first \"node ./examples/benchmark/simple.js\" \"autocannon -c 100 -d 30 -p 10 localhost:3000/\"",
     "benchmark:parser": "concurrently -k -s first \"node ./examples/benchmark/parser.js\" \"autocannon -c 100 -d 30 -p 10 -i ./examples/benchmark/body.json -H \"content-type:application/jsoff\" -m POST localhost:3000/\"",
@@ -205,6 +207,7 @@
     "typescript": "~6.0.2",
     "undici": "^8.0.0",
     "vary": "^1.1.2",
+    "verifyscript": "0.0.24",
     "yup": "^1.4.0"
   },
   "dependencies": {

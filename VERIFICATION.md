@@ -1,9 +1,7 @@
 # VerifyScript case study
 
-From the root of this checkout, run the VerifyScript CLI.
-
 ```sh
-vsc check --isolated --safe-integer lib/plugin-override.js lib/request.js lib/reply.js lib/server.js lib/route.js lib/schemas.js lib/error-handler.js lib/error-status.js lib/req-id-gen-factory.js
+pnpm verify
 ```
 
 Five existing helpers and thirteen extracted helpers cover routing, error and response status selection, HTTP/2 detection, request IDs, server log formatting and serialization policy. The status range check accepts fractional inputs. Replacing its 200.5 clause with `@ensures implies(result, Number.isInteger(statusCode))` produces a counterexample.
