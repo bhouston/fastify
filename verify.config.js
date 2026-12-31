@@ -11,5 +11,7 @@ module.exports = {
     'lib/error-handler.js',
     'lib/error-status.js',
     'lib/req-id-gen-factory.js',
+    'lib/decorate.js',
+    'lib/logger-pino.js',
   ],
 };
