@@ -207,7 +207,7 @@
     "typescript": "~6.0.2",
     "undici": "^8.0.0",
     "vary": "^1.1.2",
-    "verifyscript": "0.0.24",
+    "verifyscript": "0.0.26",
     "yup": "^1.4.0"
   },
   "dependencies": {
